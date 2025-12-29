@@ -1,0 +1,185 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "aud": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "email_confirmed_at": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "confirmation_sent_at": {
+      "type": "string"
+    },
+    "confirmed_at": {
+      "type": "string"
+    },
+    "last_sign_in_at": {
+      "type": "string"
+    },
+    "app_metadata": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "type": "string"
+        },
+        "providers": {
+          "type": "array",
+          "items": [
+            {
+              "type": "string"
+            }
+          ],
+          "additionalItems": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "providers"
+      ]
+    },
+    "user_metadata": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string"
+        },
+        "email_verified": {
+          "type": "boolean"
+        },
+        "full_name": {
+          "type": "string"
+        },
+        "phone_verified": {
+          "type": "boolean"
+        },
+        "sub": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "email",
+        "email_verified",
+        "full_name",
+        "phone_verified",
+        "sub"
+      ]
+    },
+    "identities": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "identity_id": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "user_id": {
+              "type": "string"
+            },
+            "identity_data": {
+              "type": "object",
+              "properties": {
+                "email": {
+                  "type": "string"
+                },
+                "email_verified": {
+                  "type": "boolean"
+                },
+                "full_name": {
+                  "type": "string"
+                },
+                "phone_verified": {
+                  "type": "boolean"
+                },
+                "sub": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "email",
+                "email_verified",
+                "full_name",
+                "phone_verified",
+                "sub"
+              ]
+            },
+            "provider": {
+              "type": "string"
+            },
+            "last_sign_in_at": {
+              "type": "string"
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "identity_id",
+            "id",
+            "user_id",
+            "identity_data",
+            "provider",
+            "last_sign_in_at",
+            "created_at",
+            "updated_at",
+            "email"
+          ]
+        }
+      ],
+      "additionalItems": false
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "is_anonymous": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "aud",
+    "role",
+    "email",
+    "email_confirmed_at",
+    "phone",
+    "confirmation_sent_at",
+    "confirmed_at",
+    "last_sign_in_at",
+    "app_metadata",
+    "user_metadata",
+    "identities",
+    "created_at",
+    "updated_at",
+    "is_anonymous"
+  ]
+}
